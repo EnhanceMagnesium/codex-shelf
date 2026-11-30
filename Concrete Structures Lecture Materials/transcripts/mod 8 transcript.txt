@@ -1,0 +1,552 @@
+Design will decide how much is the reinforcement in this direction and how much is the reinforcement in this direction? Now we are reaching the point.
+It's supported by a column. So we need to answer a good question. What are the dimensions of the column? Keep in your mind. I'm not asking about the height.
+I'm not asking about the height because the height of the column is the height of the floor. This is not my question. My question is, this column, cross section, will be how much time, how much?
+8 inch by 8 inch, 12 inch by 12 inch.
+What are the dimensions of the cross section? This is the first question we need to answer. What is the second question is how much steel reinforcement will be embedded in this column?
+How much? How much means how many and what is the size? If you answer these two questions, we are done with the design of our column. If you answer these two questions, how much area is T?
+What are the dimensions of the column B by T or whatever the need? Then we are done with the design. Anyone have any question? This is our exhibitation this week and the next week mainly talking about columns.
+I have a question. From a structure analysis point of view, anybody can explain to me this beam. What is the relationship between the column and the beam?
+If you are going to draw your beam, what you are going to draw here? Structure analysis. Yes. At this point, will be represented in structural analysis force as a support.
+This beam under the effect of distributed tool. So I exhibit a reaction here. This reaction will be supported by what? This reaction will be supported by what?
+By the column first. By the column first. So I have here a reaction called P output. So no nail for today, we are going to talk about different parameter called P ultimate.
+This is from structural analysis point of view, the applied axial force. This is very important. This is very important. Everybody in this room must understand this concept.
+Because the design concept is just difficult, by the way. But we need to understand what is the concept of loading the base.
+And this beam is supported by a column. If you would like to represent your beam, if you remember. Remember from last week, your beam is supported by support.
+In the real life, this supports the same column.
+That makes sense. So if you are solving your beam from structural analytics point of view, the reaction on this hole will be the applied mood or the applied action on the part.
+This is what I covered so far. We designed or we learned how to design slabs or reason. We learned how to design beams before reason. And this week and next week we are going to learn how to design columns and then I will understand and learn how to design footing and slab on green foundation.
+Very common. Slap on green. Yes, our course is concrete design or foundation design, but I'm gonna teach you these two types of foundation. Putting and snap concrete.
+Two classifications of column. One is called the short column and one is called long column. I need somebody to expect what is the difference or what you mean by short and long.
+Short and the value is long. What do you mean by short column and long column? What does it mean? Anybody can expect what is the meaning of short column and long column?
+A short column you mean if you enter your house a point like this, or what? What you mean by short column? This is a very important question. Because one of the questions in your FE exam is about this point, where a short column, what does it mean?
+Longer column, what is the concept of long column? It's a very important. So give in your mind, do you have a ruler? Anybody has a rule of one thing?
+Okay, we have one, no ruler. No, equal. Okay. We don't have a rule. If we have a ruler, actually we have a loop. And you push this ruler by compression.
+What can happen to that? Button. Button. It's called patriot. The rule will buckle. Will move laterally, unfortunately. If you have piece of words, imagine if you have a piece of wallet.
+And you apply compression on this piece of wood. And the piece of wood started to buckle like this. Once the piece of wood broken, do you think it will be more easy to be broken?
+Yes or no? Yes. So if you have a column under the effect of buckling, and the buckling is a factor, and we have to avoid or to consider this factor, which is buckling, in this is your column is longer.
+If you apply a force, and your column will remain straight line, and no lateral movement, no buckling effect, your column is called the short column.
+So guys, I did not mention the short column is short or the longer column is long. No, I did not mention that. I mentioned if you apply a force to your column and your column will be considered seriously against the buckling, in this case, your column will be considered as long column.
+But if your column under the effect of the compression will remain straight line, no buckling effect. In this case, your column will remain, will hold or will be classified as short column.
+So this is the mean difference between short column and the longer column. Buckling is very low. But the longer column will buckle very easy. Or buckling will be a very serious F or we will have some mathematical definition right now to judge your column is short or long.
+But give in your mind. The length or the height of the column is not the only factor in your mind. What is the cross section? Because if your cross section is very thick, whatever the height, your column will be stronger against the buckle.
+So we don't are we don't have only the height of the column, is the only factor. This is the reason why short column does not need short. Longer column does not mean long.
+Sometimes you have a short column with 20 feet R, and sometimes we have a longer column with 10 feet R. Really? Yeah. The height is not the vector, but we have a combination between have the cross section, dimensions combined with the factor will give you indication if your column is longer column or short column.
+So this slide looks like very simple, but it's very important. You have to put this concept in your mind. Your columns, because I see many houses in the area, unfortunately, we are not thinking about this point.
+There are two floors. So this is the second floor. And this is the first floor. And they made opening here and devote only one column extended to the roof.
+And this column is not touching any part of the house except the base and the roof. So the height of the column will extend it probably to 20 or more feet.
+So you have to be careful about these kinds of columns, because the more height of the column, the more serious effect of up. So your column, yes, we can accept the 20 feet, 30 feet and the 40 feet as well.
+That's no problem. If you look to the highway bridges, the height of the column can extend for 20 feet, sometimes 30 feet. If you have two bridges intersecting, that's fine.
+But the column is very big.
+Anyway, it's not our point right now. So this slide just showing you that we have two classifications of column, one is called short column and one is called long columns.
+Keep in your mind, the height of the column is the distance between this floor and the neck is equal. If I'm asking you, hey, what is the height of the column?
+The height of the column is not equal to the height of the building. No. The height of the column or the length of the column is the distance between this floor and the next one.
+Or the neck is the floor and the neckest one. This is the length of your column. So we are assuming this layer and this is there will determine what is the height of your column.
+That makes sense.
+Sometimes it's a fixed and the free. Sometimes it's a fix it and the fix it. Sometimes it's a fixed from one side and the hinge from the other side.
+This is dependent on. Have your column is connected to the floor at the top and the floor at the bottom. Sometimes this connection is considered hinge.
+Sometimes this connection is considered fixed. So hell the connection between the column and the bottom floor and the top floor, based on this type of connection, we are going to figure out what is the value of key.
+If the column is hinged, it hinge it, the k equal one. If the column is fixed free, fix it free. 3. The k equal 2, very critical. If the column is fixed, it fix it, the value of k is 0.5.
+More rigid, more steel. If the column is fixed in hinge, the value of k equals 0.7. Can I ask you a question? Anyone can give me example of a column.
+Fix it V. Did you see a column? Fix it 3 before.
+Okay? Okay, so what you are doing when you stop in a stop sign and not a store sign, signal sign. What you are what you are doing? Holding your sinful and trigger.
+This is what you are doing. But if you are engineered, you have to measure. If you stop in signal, traffic signal, you have to look to the signal itself.
+This is your signal.
+This column for this signal is fixed for the foundation and the three column. That makes sense. So this column, if you are analyzing this column, I know it's a steel column, not concrete, but I'm giving you a very clear example of a column, fix it three.
+If you have a steel column, fix it, fix it.5. Fix it three, this is an example of fix it three. Your column is fixed with the foundation from the bottom.
+But 3 from the top. If you have a wind, you will see this column moving right and left because it's a three. So guys, from this slide we learn. The height of the column is not equal to the height of the building.
+No. The length of the column or the height of the column is the distance between one floor to the next floor. This is the first one. The second one, this connection between your column and the floor at the top at the bottom, we can have this connection to be here.
+Sometimes it's free. We don't have anything here. We don't have anything. It's a free. Sometimes it's a fixed. Sometimes we have hinge hinge, k equal one.
+Fix it free, k equal two, fix it, fix it, k equal point five, k equal point seven if you have fix it. So the happen, the rest of those columns. It's still four to four, or is it the four to me and four to the head?
+It's a good question. If you are measuring the height or the unsupported lengths or the length that will be used in your calculation, it should be from the top of the stair to the bottom of the B.
+Okay, for the head being too much. Yes. Yes, yes.
+Or long. This slide will help you to figure out if your column is short or long. The first one, if K find L divided by R smaller than or F one, 34 minus 12 M1 divided into 2, your column will be short.
+If this exhibition is not satisfied and you find the left-hand side is greater, then it will be longer. We are not using this one, we are going to use the first one.
+K, what is the meaning of K, we just defined it in the previous slide. If your column is hedged, hinge it. If your column is fixed, it fixed it.
+If your column is fixed 3, if your column is fixed, it hinged it. What is the value of K? 1.5, 2.7. This is the value of T. What is the value of L?
+This is the height of the column. What do you mean by R is one of these? R is called the radius of geriation. Sometimes you can find L from this extent square root for Rg divided by E G.
+The gross moment of inertia divided by the area, gross area under square root, this is the value of R. Or it can be point three five the smaller dimension of the column.
+Or equal point two five times the diameter of the column if you have a circular column. So R can equal point three pi the smaller dimension of the column.
+Or R can equal point two five, the diameter of the column. Or R equals square root I gross divided by N across. So this is the one I'm gonna use if you have a circular column.
+This is the one I'm gonna use if you have a rectangular column. This one can work for both of them rectangular or circular column, but we are not using this one B, B, we are using this one or this one.
+This is for rectangular column, this is for circular column. Just to keep this slide in your market. This slide is showing you different sheets.
+We are talking about short column. That means no buckling effect. This is what you want to cover this week and make a speed. No buckling effect.
+Sometimes your column is called the tile column. Sometimes it's called the spiral column. Sometimes it's called the composer column. This is another type of column that will be covered in a different course called the steel design course.
+Let me explain what you mean by the first one. The first one, tile column. You have a concrete column with a stereo forcement coming out, and your ties are separated.
+This one, the next one, then it is one. We have a spacing S. Your toys are not continuous. They are separated. The first time looks like this. The second repoil looks like this.
+The third toil looks like this. And then you have the vertical rebord in the column. So we have separated with this thing. This is the meaning of type column.
+Your spiral column, no, we have a different story. Hey, everybody, can you look to me? Your ties, it's only one bone, one report. And this reward, everybody, please look to me.
+Can you see my hand? It's continuous. It's only one rebord like a spiral. And then you have the vertical reward coming out. This is called spiral columns.
+The third type, which is called the composer column, probably and mainly you are not going to see reverse. But you are going to see steel section, like I beam, I section, H section, channel, or you have outside tube, steel tube filled with concrete.
+This is a different story. It's all composite column. Steel and steel section and your code. Our course, we are going to cover five columns and the spiral columns.
+We will not cover the composite columns. The next slide.
+Our equation is here. This is the design equation.
+I would like to remind you for something very important. Your column looks like this.
+And we have areas.
+The axial force on the column. Coming from a structure analysis. Coming from structure analysis. One more time. One more time. You have a B. This beam is supported by a column.
+The reaction for this beam is the axial force on the B output. This is the reaction on the column coming from the hole or coming from the B. This is the left-hand side.
+To be honest with you, this B ultimate plus 1.6 light.
+How to combine this reaction and this action to get the ultimate, you have to make the combination, which is typical combination we learned before.
+Okay, let's move forward to the right-hand side. What you mean by fail? Redu factor. I'm gonna use 8.65 according to ACI for tight cold.65. Friday C, this is a compressive stress of concrete.
+F yeield, this is the yielding stress of steel. It's not written here. Anyway, F yei is the yielding stress of steel. We have two more parameters which are very important.
+Area gross, this is the total area of the column. Area of concrete. And the area steel, this is the area of the steel revolt in this column. Can I ask you a good question?
+Anybody can tell me how many and nodes did you have in this equation? Giving your mind the V ultimate will be given, or you can find it from structure analysis.
+This is the left hand side. Keep in your mind, the concrete strengths will be given. Keep in your mind. The type of steel type type of steel we are going to use will be given.
+What you are looking for in your design. Anyone tell me what you are looking for?
+I am looking for what is the cross section area of the column. What is the value of area growth? How much then later I'm gonna convert this area growth to what are the two dimensions of the cross section?
+Also, what is the value of area speed? These are the two unknowns in this equation. What is the value of area speed? Then I'm gonna convert it to how many rebars and what is the size of each rebord.
+The second unknown, what is the area gross for concrete? Then later I'm gonna convert it to this dimension and this dimension. So one more time.
+This is the typical equation to design your tile column according to ECI 318. We have to unknown area gross. This is the total area or the gross area of the column, and we have area steel, this is the area of the steel rebels in this column.
+These are the two unknowns in this equation. Mathematically, I cannot solve for two unknowns in one equation. I have to assume one. Then I can find out the value of area cross.
+This is our technique in design. But we don't have this freedom to assume whatever we want. I'm going to give you a good and very important information here.
+This is the first one. Can you read this statement? What did you understand from this one? Percentage of steel may not be less than one percent or not more than 8%.
+What did you understand on this one? Cross section of the area steel in your cross section of the column must be greater than equal one percent of area cross.
+And the less than or equal 8% of area gross. One more time. One more time. Here is your colour. This is B, this is C. Area gross, area gross represented the area of this cross section of this rectangle.
+Or this square. How much steel reinforcement you are going to provide inside this cross section, the total area steel must be within this limit.
+One percentage for this area. Or less than cannot exceed 8% of this area. You have to be within this limit. No less than 1%, no more than 8%. Okay, one of you will say, okay, you mentioned we are going to assume area steel.
+Anyone can say, what should I assume area steel? It's up to you. You have the full freedom. You can assume 1% of area growth. You can assume it 1.5% of area growth.
+You can assume it 2% of area growth, 3%, 4%, 5, 6, 7, 8% of area growth. It's up to you. You can assume whatever you want as a start for your calculations.
+Assume whatever you want. But not less than 1% and not more than 8%. If it's less than 1%, you have a mistake, you are not comply with the requirement of the code.
+If you exceed 8%, you are not complying with the requirement of the most autonomous questions. I will ask this question above.
+And our step of grid foundation will be supported by beers. Here we are constructing the whole house. So they are providing beers. Can you guide us how much steel reinforcement or how many rebels we can provide in this year Copy?
+The answer is very simple. The answer is very simple. Just to go ahead and ask one question. What is the diameter of this? If the answer is one feet, two feet, three feet, whatever the diameter, okay.
+I can guide you the area scale is one percentage of this cross section. Then you can convert this area skill to how many reports and what is the size of this reports.
+That makes sense. So this range is very critical. Please keep it in your mind. The area steel in any column or any vertical number supporting the axial force in this range.
+Don't go below 1%. You are not combined with us with the cool. Don't go above or more than 8% of the cross section. But keep in your mind, the more steel rebels, or the more area steel you are going to assume the less cross section of the column.
+One of the requirements, for example, hey, I designed my column, but I found it's a very big. So the living room or the bedroom is not looks good.
+How can I make my column smaller? Okay? If you would like to make your column smaller, you need to make your area gross smaller. Make your area steel bigger.
+So you have until 8%. The more steel revolves you provide, the less concrete. The less steel reverse you provide, the more gross, the more area or the more gross section area of concrete.
+Let's do an example. This is the last point I would like to cover today. Does it still help? Against the button? Is that understanding the columns or not?
+Okay. Where does steel? Okay, good point. Can you go back here according to the put? Do you remember what I said here? If this equation is satisfied, you have short column.
+If this acceleration is not satisfied, it's along the column. That makes sense. Can we see anything related to state in this equation? K based on how your column is connected to the bottom and the top.
+R is dependent on the dimensions of the cross section. So the steel reinforcement is not effective. Your column is effective, is affected by button code.
+Is that exactly? We are following the code. Yes.
+But you the butt link will start the first, then your steel reverse will support your bucket. But will not prevent it. Does that make sense? So steel and columns are kind of preventive measure.
+Yes. This is a typical question of your design. This is the typical question. We need to design a square tile call to support an axial dis unit.
+Equal 130 cap and the axial life load equal 180 km C of concrete is given. And the F yield is given. This is the typical design question in your column.
+I have a column, I don't know what are the dimensions of this column. From structural, I found the reaction on this column, did load alone. Equal 130, live loot alone.
+Equal 180. What are the dimensions of this column? And how much area speed I need to provide? Not only area steel, but in me, how many remote? And what is the size of this universe?
+First of all, I cannot design against the digital alone or against the life load alone. I have to make a combination. How to make a combination?
+I mentioned the ultimate equal 1.2 dead loop plus 1.6 right loop. This is how to combine two values. One is zip load and one is life. According to ACR.
+I'm sorry, A S C C E 7. So 1.2 did rule 130 plus 1.6 live rule 18. So your ultimate XL load on the column equal. 444 K. Then I am going to write my equation.
+A PNF, can you remind me 0.8? A 0.85. F prime C area gross minus area speed. Is it true in the equation? I think. Yes. ID so. Yeah. I believe. Before moving forward with this equation, I would like to assume one more point.
+Are you going to assume area steel equal how much from area cost? Given your mind. We have a range. 1% to 8%. So what you are going to select here.
+Don't ask me. It's up to you as a designer. It's up to you. 1% until 3%. One okay. 1.5. 1.1 is okay. 1.9 it's okay. 2, 3, 4, any number, it's up to you, but should be in 1 to be.
+I'm gonna call it this one percent. If you ask me, why is that stuff with 2%? You have the full freedom to select the first step. It's up to you.
+No rush, no uh pressure to assume whatever you want, but should be must be from 1 to 8%. Let's start. The next hand decide will be 440. 4 times 10 to power 3 to be in bound.
+Because right now it's in K. I have to make all numbers in bound and edge.8 is a column stuff. Do you know what is the value of A? 0.65. Point H5 is a constant.
+Do you know what is the value of compressed stress of complete or subscribe? Area growth, I have no idea. Do you know what is the value of area steel?
+I have no idea, but I assume the 8.01 area cross. Plus, we are using steel grade secus t. So it will be second. What is the value of area steel?
+I have no idea, but I assume the area steel equals 1%, which is point to O1 area cross. If you look to this equation, how many and rules do we have right there?
+Only one. Only one. Area. Go ahead and simply form this equation. The value of area. So I am going to go ahead and decline and then we will match our numbers.
+Multiply what? That is your three. So I get the Plus by the one. This one? No, the whole term is represented by P out. Okay.
+One minus point over equal point. Is that correct? Okay. So nine nine.
+Okay.
+How much you got? Any help? You got a number.
+Anybody? No? Yes. Two hundred and fifteen point define.
+This area gross represented the area of the column. And we are going to design a square colour. So I need to convert this area gross to square. So what is your recommendation about the dimension of the column?
+What should I do? I'm gonna take square root of two hundred and fifteen point three. The square root of this number will give you fourteen point six seven inch.
+So what are you going to assume the dimensions of the column? Yes, any number. It's up to you. This is another second chance for you as a designer to select whatever you want.
+You can select any number to be more greater than this number. To be honest with you, go ahead and assume integral and even number. So I have recommended to be even number, not any number.
+So I'm gonna assume it's six things.
+Guys, I cannot assume fourteen. Fourteen is wrong. Fourteen is unsafe. Because the minimum dimension I can assume or I can accept is fourteen point six seven.
+I cannot go below this number. But I can go above this number whatever you want. So I assume the cross section area of the column is sixteen by sixteen.
+Anyone can tell me what will be the areas? What will be the areas T one percent of sixteen five sixty? I assume from the beginning that my area steel is one percentage of area gross.
+I adjust it. My area growth, it's no longer two fifteen point three. It's it gives the steel by sixteen. So oh one time sixteen by sixteen. So the value of area skill equal how much?
+How much? Two point five six inches weight. Then you have the whole freedom to assume what is the size? Let's start with size number five. Size number six.
+Size number seven. Anybody can remind me what was the area of number five? What was the area of uh steel revolved number five? So two point five six.
+This is the total area steel, divided by point three one. I'm gonna use nine report number five. Okay, can you remind me what was the area of number six?
+So two point five six divided by point four four, I have six or number six. Okay, can you try another one? What is the area of number seven?
+So I need five remote numbers. You have different options. I decide my column dimension to be sixteen inch by sixteen inch. Now this is a step of how many remote and what is the size of your remote.
+You have different options based on the not the size you are going to use. Which size? It's up to you as a designer. So anybody can suggest which one of them?
+Keep in your mind, this is very important. The number of remote must be even number. See, it's not wrong to select 10 rebar alpha five. Do you have any comment?
+That's fine. Yes, by the way. I'm not paying any anything for my pocket. This is the reason why the line we keep in. That's fine. Why? Why I need it to be 1.
+Hey guys, your rebar must be symmetric. If you put here 3D bars, I must bother the if you bought one report here, so based on this distribution, all the time the total number must be even now.
+Does that make sense? If your calculations give you odd number, increase it by one to be even. That's fine. If you decide to use the sixth number six, that's fine.
+So you have six city bars, number six. If you would like number five, okay, I'm gonna increase the line to be ten. If you decide to use number seven, okay, I'm gonna include this number by one to be six revolves number six.
+But your number must be even number in your pocket. That makes sense? Yes, right. I would like to give you a hint. This is the last point I would like to cover today.
+Just imagine we have a building. One, two, three, four stories. I have a building with four stories. One, two, three, four. I have a beam here. I have a beam, I have a beam, I have a beam, and these beams are supported by this columns until you reach it to the foundation.
+I have a question. If you have a problem with one of these beams, for example, if you have a problem with this beam, anybody problem, this beam is broken, for example.
+This beam is broken. Anyone can tell me the effect of this broken beam will affect on the whole building, or only on this floor. You have to fix this beam to save this floor because this is a local problem related to this floor only, but imagine if you have a problem with this column, the whole building will be affected.
+So when you are designing your column B. Because you are talking about element supporting the whole thing, not just the supporting part of the bill.
+Does that make sense? Like your foundation. If you have a problem with foundation, unfortunately, you have a big problem with the whole thing. That makes sense.
+So these there is some parts of your building, you have to be more attention, and you have to be generous. Like this example. Your calculation finds your dimension to be 14.67.
+And you made it 16. You are not generous. Take it 18, 20, 22. You are uh you need 14 and you made it 16, okay. I will not say it's wrong, but be more generous, more than this number, and your number is nine number five.
+Okay, I'm gonna make it 10 number 5. I'm gonna make it 12 number 5. That's so this is the meaning of being more generous when you are designing your car.
+We will do more examples on uh Wednesday, probably on Wednesday, we will have a guess. 3D vending probably and uh if we don't have I will do more examples on the column.
+Thank you so much. If you have any questions.
+One more important. We are talking right now about short columns. Anybody remind you what you mean by short columns? What does it mean? Short. No effect of buckling.
+I don't care about buckling. The column will remain straight without any effect of buckling. I told you to design your short column. We have two options.
+The first option, your column, column is called tile column. What you mean by tight column? The ties of this column are separated, distributed with equal space.
+The second one that will be covered today is called the spiral column. What you mean by spiral column? The only difference between tight columns and the spiral column, how you are going to provide their parts.
+Can you look here? Your ties looks like one rebar in the shape of spiral, like this. It's only one piece. But this piece is rounded around a vertical rebars in this way.
+If you have this setup, then your column is called the short column spiral. So spiral columns mostly because you cannot make this arrangement of the spiral with a rectangular or square.
+This is the reason why most of the spiral columns are circular column. They are they have a cross section or a circle as a cross section. So a spiral column are cylinder with continuous helical rebar wrapped around the column.
+This spiral provide support in the transverse direction. How to design your spiral? We have manually.
+Sometimes you can make it like this. So this distance, for example, is three inch. This distance, for example, is six inch. And also you have to tell me what is the size of this spiral.
+Are you going to use number three, number four? I think most of the time it's number three, maybe less than number three. Because you cannot make this spiral with bigger size of the enforcement.
+Anyway, but the size of the rebar beside what is this the batch S, they are the two parameters we have to consider. So we have two equations here that can be used in your design, but I am going to introduce another concept for design.
+Where are the tone? Do you remember this table? Yes. We covered this table before. We have another table here for the table. Not this one. Very well.
+This one.
+Size and the batch of a spiral accordingly to ACI pool. This table will help you to figure out what is the size and what is the bitch for your spike.
+Based on what? Based on diameter of the column. First of all, what is the value of F of R'C. We have four values. You can select one of them if you are in this one to 2500, 3000, 4000, 5000.
+Well if you all ask me, hey, if we have something else, okay. If you have something else, go back to the given equations and use your hand calculation to figure out the design.
+You cannot use this table. If you have a concrete strength, something not listed here. So for example, as you your F C is 4,000. You have to decide what is the grade of steel reinforcement.
+Are you using grade 40 or grade 6? Your yielding strength for the thousand or 6000. One of you will ask me a good question. Hey, if you have something else, go back to the given equations and use your hand calculation to figure out that sign.
+SU we have 4000 PSI for concrete and the C is T thousand PSI for C. So we are working with this column. I'm sorry, this row and this column. So we are here.
+We are here. Second, what is the diameter of your column? Your diameter of the column. Because as I mentioned, we are talking about spiral column most of the time is circular column.
+So what is the diameter of this column? If your diameter 14, 15 inch, that means I'm gonna use this one. If your diameter is T23, I'm gonna use this one.
+24 to 29, I'm gonna hit this one. 30, I'm gonna use this one. One of you will ask me, hey, if the diameter of the column is something else, if it's something else, go ahead and use the given two equations to figure out that.
+SUR diameter is 26. So we are in this range, so I am the here is the diameter I'm gonna use the size of your rebar. 38 inch diameter, and here is the bitch S2 and the quarter inch.
+So your spiral. I'm gonna use rebar that will give you 38 inch diameter. So go ahead and select which size that will give you this diameter, this size, and here is the H this distance between this one and the next one is two and the quarter.
+So this is the size, the diameter of this rebar, 38 inch, and this is the bitch, which is the distance between a point and the link is the similar point, the neck is similar point.
+This is how to use this table in your design. Table A for Thiel, what is the diameter of the sticky ball that we're going to use in spiral? And what is the pitch?
+The pitch means the distance between a point and the next dissimilar point. The point and the neck is the similar point. This is called the pitch.
+So this is the size and the h four spirals according to ECI for specific conditions, Fric, these values, F yield, these values, and these diameters of the column.
+One more time. If you have something else does not exist, I am giving you another 2T equation C here can help you to design your colour. Or design your spiral.
+By the way, the two parameters we are looking for is S and DB. DB is the diameter of the spiral and your S is the H. What is the out of the spiral?
+Yeah, you can see it here. DC is the diameter of the core out to out of the spiral. If you look to this column as a cross section, the diameter of the column, diameter of the column is the diameter of the surface.
+This is the diameter of the column. But if you measure your diameter from your spiral out to out, this is called DC. So anybody can tell me what is the value of DC related to the diameter of the column.
+Just I need to subtract one. Two cover. This is called the concrete cover. We have here concrete cover, two inch, probably. We have here another concrete cover.
+If you subtract the whole diameter for the whole circle, minus two concrete cover, you can get the value of DC. This is the minimum diameter of the core out to out of the spiral.
+To be honest with you, the part of the concrete inside the spiral is called core. So the problem defining or the statement defining diameter of the core means the diameter of the inner part of concrete.
+And out to out of the spiral, I'm gonna measure this diameter from outside to outside of the spider. Anyway, you can put your numbers. So we have to unknown what is the diameter I'm gonna use, what is the pitch I'm gonna use, you have to assume one and get the second one.
+If you decide to use your n connection. Okay, regardless the design of the spiral. I am going to design the column itself. Because we have to start with the column itself.
+Do you know why? Because I don't know what is the diameter of the column so far. So you have to design to start to design your column first, then you can design your spiral.
+You cannot start with the spiral because we have to know what is the diameter of the column we are going to use. We have this equation which is very similar to the one we used last meeting.
+The left hand side is the ultimate, which equals 1.2 plus 1.6 life. The right hand side 0.85. Last time it was 0.8. Fa your Fe value is 0.75. Last time it was 0.65.85 prime c area cross minus area C plus F E to the time area steel.
+I'm gonna assume area steal something between 1 to 8% of Linux or area plus.
+Hey, give your mind, guys, the equation we use the last time for a pi column. Fe n equal 0.8 Fein 85 F prime C area gross minus area st year 5 areas d.
+Please note the difference. We had 0.8, now we have 0.85. We had Fe equal 0.65 now, your Fequen 0.75 for spider. And the rest will be the same. We are going to use the syntic league.
+We are going to assume area steel first as a percentage of area growth. How much you are going to assume? It's up to you. You can assume from 1% to 8%.
+Whatever you want. Let's do this example, which is a typical design example. We need to design a spiral column to carry or to support this loot.
+No, it's a factor loot. So this is P alp. This is given by factor loot, factor loot means P al. I did loot and light loot, they are combined together and they give it to you as a factor loot to alternate scale.
+F a prime C is given F yield is here. I'm gonna change it as F y to be C is T so I'm not just so I'm gonna start the first to design the column.
+Then later I'm gonna start to design my spider. So since we are using spiral column, I am going to provide the equation for the spiral, which is F N point to eight five Fa.85 Friend C area cross minus area steel plus F E minusc.
+I am going to assume area steel equal one percent of area cross. So F N, which is the left hand side equal to the factor dilute, 375. I'm gonna multiply it by 1000 0.85, the value of A is 0.75 plus final if the prime C is 3000 area gloss minus area steel, I assume the H1%, so 0.01 area gloss plus F yield the sec is T thousand plus area steel 0.01 area cross.
+The only unknown in this equation is area growth. What will be the value of area growth? Can you try yourself for check my number?
+How much?
+Yeah, go ahead. Yeah, 188. It's 88. I have no idea.
+What do you think? Any third, third party. Oh, yeah, 100, right? 0.3, yes? Yeah. Yeah. 188.3 inches square. Yeah, go ahead and check. Because it's a very long calculation, and you have to be careful how to use your package and how in your calculation.
+Very important. With the t here will give you a different number. You may uh do it in several steps. It's up to you. You don't like you don't need to do uh one one step calculation.
+You can first maybe simplify this part and move this part to the other side and you do some simplifications, then you can figure out the final answer correctly.
+You don't need to do it in just one step. Did you got what 88? Yes. Assume, assume. Okay. So the area growth of your column is 188. I need this area gross to be a circle.
+Okay? What is the diameter of this circle? Capital D. What is the area of this circle by divided for diameter square? I need this area equal to this area cross.
+So I will say by divide four diameter square equal 188.3. Then a square root, I can get the diameter. I got 15.5 inch. When I equate 188.3 equal by divided for diameter square, the diameter I got is 15.5 inch.
+Hey, I forget to mention one of you in the exam. After he or she I cannot remember.
+Something like this. So the student say, okay, I'm gonna use H6. This is not correct. If you got a value, 5.7, this is the maximum value to be seen.
+You can use 5.7 or a smaller. But if you go bigger, that means you are not satisfying the requirement but your design. Exactly like this. You need a diameter 15.5.
+Can I make it 15? You cannot. You have to make it 15.5 or bigger. Because bigger means bigger concrete. Bigger column. More C. So 5.87 inch, this is a spacing between steals.
+I can make them closer. That means more sterals. To be more C, but you cannot make it bigger spacing to so you will you will not be C. So be careful about how you are going to round your number.
+Anyway, so you have to option 15.5, I'm not using any decimal numbers. So you can round it to C is E, 18, 20, 22, 24, 26. It's up to you. What are you going to do?
+To say what you are going to select for your diameter. It's up to you as a designer. C is 10 and up will be good. But choose your diameter to be even number.
+Any suggestion. 18.20. Are you weighing anything to your bucket? No. So I'm gonna use twin. Twenty inch. Why to any inch? Okay, go ahead and assume it is T.
+Y8, okay, go ahead and assume 6. 22. It's up to you. So I am going to assume my diameter is the diameter of the column with the 20. So the area gross right now will be pi divided 4 by diameter square.
+So the correct or the actual area right now became bigger.
+I got 314. I assume that my area st to be 1% of this area growth. 314. So the area would be 3.14 inches quite. I decided to use number 5. The area of number 5 is 0.31.
+So I need 11 reverse. Okay, I can try number 6.4. Is it point four? I need each eight rebord.
+Given your mind, if your column is a circular column, I don't have requirement that the number must be even.
+A even or odd. It's up to the design. So 11 number 5 is good, 8 number 6 is good. You can arrange, do you know? If you open auto get, we have a common called array.
+So you can select this circuit or this steel rebar and they make array pool array, so you can arrange any number in this circuit. 11 will not be accepted if you have a rectangle or a square column.
+Because I cannot arrange 11. If you put 3 in this side, you have to put 3 on the other side. So your number must be even. But for a circuit, it's okay your number to be even or odd, it's okay.
+So I finished the first step in my design to figure out what is the diameter of the column and how much vertical steel reborn. Now this is the time to design your spiral.
+Around this vertical rebord, we have a spiral. We have a spiral, will be like this. So your vertical rebar will be like this. So how to design your spiral?
+I'm gonna start first with the table. If yield is 600, and your diameter I assume the 20. So I am in this range. And if right C is 4,000, I'm sorry, 3000.
+So this column by this diameter, this row, very call. Their size of your spiral will be 38 inch diameter. 38 is 0.83. Anybody can open the table and they tell me which bar size with this diameter?
+Diameter. Diameter, not n. Asking about diameter. Number three. Yes, number three, the diameter is 0.375? Yes. So number 3. What is the b? It's 2 and the 3 quarter.
+So this bitch will be 2 and the 3 quarter. And the diameter of this one will be number 6. I am done. So give in your mind for a spiral column. We have to provide two.
+And how much is the steer reward? The vertical. Second step, you need to divide the spiral by telling the knee. What is the diameter? What is the size of this spiral?
+And what is the b? This can happen from this t. This is the size, and this is the H. Size and which 8 is number 3. Quarter will be this, that number 3.
+I didn't see any rebar smaller than number 3.
+This is what we said in short column, by the way. We still talking about short column. But I am going to introduce something else. What we cover through call is a short column under the effect of XL.
+Only compression. Nothing else. But sometimes, for some reason, I will ask you when. But sometimes, for some reason, I will ask you when you have a column under the effect of axial force and moment axial force as a compression and you have a moment.
+Anyone can tell me, do you think this column is under axial force only or axial force and this is very important more than how to design, how to design it specifically.
+But we need to understand what is the difference between this condition and this condition. This foundation will happen and when this condition will happen.
+Right now in this building, do you think this column? Under what?
+Which is a white of the floor above it. But the width of the floor will be transferred to this beam bar to this column by a beam. But a beam starts from the column.
+Okay. And you say we have distributed load in this beam, which is shifted away from the column, so we'll make moment. Actually, no, because the only contact between the column and the beam around this area.
+And the reaction of this beam will be supported at this point. So the column will be under the effect of X and vertical force coming from the beam at this location only.
+To be more specific.
+This is your building. If the applied loop on this building did you live, snow loops, your column would be under the effect of X and U. To be more specific.
+If your building write now under the effect of gravity root, vertical direction loot, any de loot in a vertical direction. Any live load in a vertical direction.
+Any snow load in a vertical direction. Any vertical direction of load will make axial compression on the columns only. But if we have lateral coming from earthquake, coming from wind loot, coming from any source of lateral loot, the lateral loot would like to make this building to overturn.
+This overturn will cause moment on each column. That makes sense. So your column in the normal condition, which is dead loot and the light load, we will have only axial compression.
+But if your column in a building and this building under the effect of gravity rule, which is dead life norm, decide lateral rule coming from wind or fake, in this case or this scenario, your column will be under the effect of axial compression and moment.
+If you have a column under compression and moment, how we are going to design this column, this is the topic will be covered in the study. But today I am going to introduce when we have this in your column can be under the effect of axial load and moment.
+So we have both of them on the column. How to design your column and this is we don't have calculation design equation, but we are going to use this typing, which is called interaction typing.
+What is the value on this axis? So your value here with the intersection of your value here when locate a point, this point will help you to design your column.
+This is the case if you have axial root and the ultimate end. Both of them. Guys, do you have any question? I would like to highlight what is their plan to finish this course.
+So we still have one more week in November in October. So I'm gonna finish the column. Then the first week of November, I am going to start with footing, how to design isolated footing.
+The second week of November, how to use foundation to design your footing. Second week of November, how to design your footing using laser foundation.
+Third week, I am going to provide you with a new part I did not cover before. It's talking about slave on foundation in this picture. Because there is a big difference.
+We are in complete design course, not foundation design course. But I would like to introduce this topic because it's very important and you have to understand what is there cracks, expected cracks in your building, and what is the indication of these cracks.
+And I will also introduce this surveying device. It's called the Z level. This zip level is a device that can help you to measure elevations. If you have foundation of any building, for some reason, during the summer, during the winter, the soil under this foundation moved it out.
+Shrink. For any reason, you don't have enough water, the water is very very hot, whatever, and this happened most of the time on the edges. So if you lost the support soil under the foundation, the foundation will start to move.
+Like this. So I am going to use this device, and I will set up my reference point at the middle of the house. This is my reference point. I'm gonna assume this is my implement at this location.
+And please don't move this one from your reference until you finish your measurement. Okay. Then I will use this little part, and this little part is connected with a wire.
+This wire can be extended until 100 feet. Yeah, this one is 100 feet. So this wire can be extended until 100 feet. So I'm gonna put this part here.
+This part has a screen that tells you what is the elevation of this part of the foundation relative to the reference board. Mostly, if we have movement like this, this device will tell me negative that means down, for example, 1.9.
+You can read here the number of movement. So I will understand that typically your foundation must be leveled. If this one is zero, this one should be zero, this one should be zero, this one should be zero, this one should be zero, because your foundation must be horizontal.
+But for active movement of your foundation, this side move it down a little bit. How to measure this movement? We are using this typical device.
+I will start at the reference point at the middle of the house, the point I did not exhibit any movement at the middle. Then I will move this bar to this side, actually at different location of the foundation, but mostly the edges will be the more critical.
+This device will give you a reading here, it's a digital, and this reading give you negative means down 1.9. Sometimes positive up 1.9, sometimes.
+My question is, and I need somebody to answer this question. Do you think the negative 1.9 reading from this device is good indication, or the only indication, or the final indication that you have foundation movement?
+No. Sometimes during the construction, the worker did not level the foundation surface perfect. So the foundation surface looks like this. Yes, you cannot see with your eyes, but the surface of foundation or the surface of create is not leveled 100%.
+So this point will be higher than this point. So probably we have the fix from the construction step. So how can I judge it? This is the second point you have to conduct visual inspection.
+You have to go around the house, you have to investigate these corners, you have to investigate these walls, you have to investigate the roof in this area, and you have to find cracks.
+So if we have distress, cracks, besides your reading, I can conclude we have foundation movement. That means that. So this is what the structure engineer or the foundation repair guys will do.
+But if you have a problem with your foundation, don't contact the foundation revere comment. You cannot ask the contractor who will inspect and he will reveal.
+Because 100% he will say you have a problem. Why? Because you need to provide it.
+So he will tell you the trop what happened to your foundation. Most of the time we don't have crack, but we have this reading, so the conclusion is here, watching your foundation after six months, go ahead and review this reading.
+After six months, if this reading became negative 2.5, that means you have active movement in your foundation, and you have to take action to stop this movement.
+So this is part of the course. I'm gonna cover it after the isolated footing and after the reserve foundation. And I already bought this one for 999.
+I I gave 800 and the development paid 199. No, I'm paid from uh not for my topic. This is a research fund for um uh it's a fund I received it from the university, so I think this is the best device because I'm gonna use this device this day for construction course, review course, concrete design course, and the daily construction course as well.
+I have to display this concept because this concept is very common here. We have this problem everywhere in houses in Texas, so everybody should be aware what's going on.
+Thank you, and we see you next week. We don't have homework this week, by the way. The homework with you is after we finish the card.
+So yeah, I will I will cover uh the remaining part of this module, but let me first uh talk to you something uh more important. Uh guys, do you have a plan for what will happen next?
+You are a senior student right now, so you still have one more semester? You almost done with this month by the way. So you still have one more semester.
+Uh actually by December or maybe January, you are ready to sit for your FP exam. You are legable to register for this exam. So I think 200 or something like this.
+So do you have a plan? Are you ready? Yeah. Yeah, I'm I mean for me I'm fine. I'll be able to do that. May June, summer, yeah. Um because if you don't have if you don't have a plan from now and you leave yourself after graduation, I will I will start with my plan.
+Uh you will never because after graduation you will start to adjust your resume to your C B, apply for a job. Uh if you start your job, I don't have enough time because I have to set up a family and uh new house or uh make some money rather than study again and finish your master degree.
+So you know what I mean? So after graduation if you leave yourself uh you will not have enough time. But if you put a plan, okay, uh like uh uh your classmate he said uh by summer, okay, he has a plan.
+Maybe he will do it in October, November he has some delay, but he has a plan. Does that make sense? If you don't have a plan, I believe you will have a problem to finish these exams.
+Uh as I showed you before, I have this is um the fastest one. He
+Value is very simple, and I'm gonna show you just a few steps and everything will be done. But you have to understand this concept. What is the problem?
+If you have a column, and we have another column, both of them are identical in dimensions, in material, in reinforcement, everything is the same exactly.
+If you have only axial force, or if you have axial force and moment, do you think this is a good question? Do you think the two columns will support the same maximum axial force?
+If this one has a capacity, maximum capacity of 200 km, do you think the same column with the same material with the same reinforcement, but we have a moment in this scenario, can support the same 200 capital or this capacity will be a little bit or more later.
+What do you think? Less. Why? Because it has a moment on top. Okay? Yes, the 200 capacity, maximum capacity, we can reach, if you have this axial loot alone, unfortunately you cannot reach it if you have a moment.
+So if this moment equal, for example, 50, probably this load will be reduced back to 150. And if this moment became 70, this axial capacity will be reduced to more 100 to n if this moment increased to 90, probably this capacity will be reduced to 90.
+This is the reason why we have something called interaction diagram. This is M ultimate, this is P ultimate, and this is your interaction diagram.
+Can you see it? I will explain what is the meaning of this interaction diagram. It's called interaction diagram. One more time, how to design your beam.
+If you have a moment, it's a piece of key. I'm gonna explain it in an example. But what is the concept? What is the difference between a column under axial force only and a column under axial force and the bending?
+What is the difference between or what is the philosophy behind the design of two cases? This is your interaction diagram. Anybody can tell me specific this diagram should be like this.
+Anyone can tell me at this point, what is the value of M ultimate? Zero. And what is the value of P ultimate? Zero. And here is your B max or B ultimate.
+What is the meaning of this value? I have, for example, 50 moment, that means your B ultimate will be a little bit less. The more moment you have the more reduction of the value of the element.
+That makes sense. So this interaction diagram is giving you a relationship between the applied moment, the capacity, and the axial force capacity for a given column.
+This relationship have to read it very simple. The value of the M ultimate will give you the value of the B ultimate we can reach.
+But after the M ultimate increase, increase, increase, we will have more reduction in the axial capacity. Does that make sense? This is very important to understand this.
+So what about the value of the lines? For this one. Yeah, we have here some specific behavior because your column at this point, you will have much value of moment and the value of axial load, your column not became a column.
+It's behaved like a beam. Because your moment the value is much bigger than the axial loot value, so your B, I'm sorry, it's a column, it's a vertical element, but behave more like a beam because it's under.
+This is the reason why this behavior is a little bit different. Does that make sense? So this point is very important. The more moment you apply your column, unfortunately, the less axial load capacity.
+This is their definition, I just explained column interaction diagram is a visual representation of the combined loop. Bending moment and the axial loot.
+It will that will cause the column to feed. This diagram, the x-axis, represent the bending moment, the column might experience, and y axis represent the axial force, the column might expect.
+This is some definition, but this is the main idea of the interaction diagram. Can you see?
+We have failure in compression and the failure in tension as well. So compression failure. And tension failure at the same time. This is the reason why it's called the balance failure.
+Before this point, we have compression failure. After this point, we have tension failure. This is the reason why your column behaves like a beam more.
+Not a column. This is the reason why we have a little bit difference in behavior of this code. That makes sense. This is how to understand the meaning of interaction diagram.
+And you should expect something like this or these questions in your F exam. What is the meaning of interaction diagram? If you have more moment, what will happen to the axial force?
+What is the meaning of this point, the highest point, or the last point in your curve? All of this information, just the basic information about the interaction data.
+Sometimes your column, as we mentioned before, can be square or rectangular. Sometimes your steel reinforcement is uniformly distributed inside the column, and sometimes the column, the steel reinforcement is only distributed at this edge and the dist.
+Or this side and this side. Sometimes, yes, we have square column. However, the distribution of the steel reinforcement looks like a circuit. Especially if you would like to apply spiral around this reinforcement.
+Sometimes your column is a circular column. So we have different arrangements. We have different arrangements. I prefer for myself, if you have column, I prefer to distribute my reinforcement uniform.
+If you have a circular column, okay, I'm gonna distribute my reinforcement in a circular shape. But I don't like this one because this edge will be very critical because you left it without reinforcement.
+So we have some advantage and disadvantage for each one, but this is the current scenario or current cases for steer reinforcement. How to design your column under the effect of P ultimate and M ultimate.
+If you go back to previous week, first estimating I told you if we have P ultimate, which is 1.2 dude plus 1.6 like loot, how to design your column if you have a 5 column and how to design your spiral column.
+If you have a spiral column, but we have only B ultimate. Today we have another column with B ultimate and M ultimate. How to design? How to design your column if you have B ultimate and M ultimate.
+Keep in your mind, P ultimate equal 1.2 D plus 1.6 like 2. M ultimate will be the same. 1.2 D plus 1.6 life 2. I'm saying P did do plus B like loot.
+M in the good plus M life. If you have each value alone, they do their own life with alone for P and the moment, how to combine them together to figure out the value P ultimate and MR.
+We have zero step and then step number one, step number two, number three, number four, and then we are done. The first step because the concrete dimension of the cross section will not be given.
+I am not going to assume. I am going to design. So we can assume the column dimension to satisfy this requirement. Area growth, the total area of your column.
+C. Once you get the area growth, I can convert this area growth to any shear up U Square, rectangle, or a circle. If this is B, this one will be B.
+If this is B, this one will be T. And if this is a circular, this one will be your diameter. So the area gross you found here equal P square. If you have a square.
+Will equal P5 D. This area growth you found here will equal by divide for diameter square. So this step will help you to start the dimensions of your colour.
+Because the dimension will be required later. So how can I figure out the dimensions? Don't assume anything from your mind. Just to follow this step.
+The require the area area gloss, I guess, equal P ultimate divided by point six 60% only of the compressive strengths. I can give you estimate for the area growth, then I can convert this area gloss to any shape of the column, square, rectangle or circular column.
+We still look in for steel reinforcements. To figure out your steel reinforcement, I am going to follow these four steps. Actually, they are not four.
+I think there are six. Yeah, we still have more here. Step number one, I am going to calculate the Pn. Did by this Fe can be 0.65 or 0.75. This A can be 0.65 or 0.75.
+Anybody remember which value I'm gonna use? And the wind? 0.65. Did you see this number before? If it's a tight cone.75 if it's the spiral cone.
+Are you going to provide spiral? If you are going to provide your ties as a spiral, I am going to use 0.75. If you are going to provide your ties like several steer ups, I am going to use 0.65.
+So up to up to the right. Step number two, I am going to figure out the value of Mn. Equal M ultimate divided by Fa. I am going to divide the value of Mn by the value of Pn to figure out the value of the eccentricity, which is called E.
+Step number four. I am going to figure out the value of gamma. What you mean by the value of gamma? Look to this sketch. If this is your dimension of the column, that the bigger one or the longest dimension of the column H, the distance between this row or this column of steering enforcement and this one will be gamma H.
+After you subtract the concrete cover. And this side, I can find out this dimension. This dimension will represent the gamma H, so I can find out the value of gamma.
+For example, let's do an example. If the total dimension is 20 inch, I am going to subtract one and a half inch concrete cover. One and a half inch concrete cover.
+So the remaining distance between this column and this column will be how much? 17. This 17 equal gamma h. The H is twin. So what is the value of gamma?
+Your gamma will be 17 divided. So step number four, what is the value of gamma? Your value of gamma, you can find it from the geometry of the cross section.
+As I mentioned, the distance between this column of steer reinforcement and this column of steer reinforcement, this distance equal gamma h. So what is the value of this factor gamma?
+Go ahead and assume your concrete cover. Then you can find out this distance, this distance equal gamma h so I can find out the value of g. One more time.
+Or you can find them from structural analysis. You can find them from structural analysis, or they will be given a new problem. Then I am going to assume my required dimensions for the cross section.
+Calculate the area gross, then I will convert the area gross to whatever the shape of your colour. Next, what is the value of P ultimate? I'm sorry, Pn, because P ultimate is given.
+Divide P ultimate by Fe, figure out Pn. What is the value of Mn divide the given M ultimate by Fe? And what is the centricity Mn divided by Pn from step one and the two?
+Step number four, what is the value of gamma based on the dimensions of your process? Step number five. I am going to figure out these two values.
+Divided by F by C by area gross, which is B time T of the column. R n equal Pn time eccentricity that you calculate from step number three divided by F C area gross, which is P time T or P time H.
+Time H one more time. These two values will be used in this interaction diagram. We have here the value of R n. For example, your value n is point to.
+And this is the vertical axis, which is the value of Kn. Which one is T N? Yeah, there you go. This is Knight For example. Your value is after you calculate it from step number five is 1.2.
+So I put the value of R n here, I put the value of Kn on the vertical axis. Go ahead from this value up. And go ahead from this value horizontal.
+The two lines will intersect each other. This intersection point. Probably, probably you will hit this curve. Or probably hit this curve. Or probably you are in between the two curves.
+Keep in your mind. Each curve represents a value of row. Anyone can see something from this road? Do you remember something this value? Suppose what is the minimum value?
+How much? How much? What is the maximum value? Do you remember something about this before? Less than two?
+We have an information before the highest or the range of the steel reinforcement in your column should be between 1% to 8%. So if you look to these curves, you will find them between 1% to 8%.
+Which value I'm gonna use in my column based on the intersection of this vertical line at the value of R and the horizontal one with the value of Un will tell you what is the value of rho I'm gonna use.
+If your value of your intersected point failed between the two curves, so you have that choice. I can say my value is going to O 7. This value is closer to 0.07.
+If it's closer to the other curve, it will be 0.78. That's exactly x. So based on the value of Pn and the Rn, I'm gonna select the value of row.
+The reinforcement ratio. And this row equal area steel divided by area growth of the column, then I can find out the value. Let's do an example, real design example, and see how to apply these A distance.
+It's a very simple, very easy, very interesting to understand or to use this interactions like.
+Except from structure analysis, given the axial 4. P ultimate equals 600 cap from structure analysis, the moment is given by A D kept, f of prime C for concrete for thousands, it's 6000 if we design our column to be short column.
+I'm sorry, short square column, and the steer reinforcement will be uniformly distributed. So let's start. I am still I'm going to start with a step number zero.
+Area growth. Do you remember what was the value of area growth of the column? P ultimate divided by 0.6 F'C. Okay? The value of B ultimate is 600 kept.
+We have a little mistake here. Anybody continue on to the Cold L.
+This one is PSI. This one is K. PSI means the boundary square inch. I cannot use K and the pound. So I have to multiply this enumerator by 1000 to be in bound.
+So the required area will be 250 inches.
+Okay, you have three options. You can convert it to 150 to square, or you can convert it to rectangle, or you can convert it to a circuit. As a designer, it's up to you.
+Go ahead and select whatever you want. But we are not a designer right now. We are looking for the problem statement. The problem is asking for a square call.
+So this side length will see square root of 250, and this side length will be square root for 250. How much? 15.81 inch. 15 to 81 inch. Go ahead and select the cross section dimensions.
+But it's up to you. It's good. 18 by 18 is good. 20 by 20 is good. Anything above these two numbers. 15.81, anything above will be good. 6. Okay, it's 2 by 6, but I will be more general than you.
+I am gonna apply it 20 by 20. I don't like at one step later to be unclean. That makes sense? So I don't like to repeat my steps one more time. And remember what I told you before.
+The more concrete you provide, the less steel reinforcement you will need. So I don't like one day when you are doing your design. I found myself outside the last curve.
+So I don't like because if you fail above this last curve, you have much steel enforcement required, which is above the maximum you can put, we have to make and assume bigger dimensions.
+That is so it's okay, that's fine, but I'm just gonna do what is maybe the problem if you use the smaller dimensions. Yes, they are good, they are safe, but probably you will have another problem in the future.
+So I am going to use 20 by 20. Let's go. Okay. Step number one. Hey, the problem did not decide which type of column I'm gonna use. For a square, probably we are going to use 5 columns.
+It's a very uh difficult to uplaw your spiral. The spiral mostly related to circular column. If you don't have circular column, it's a very difficult for a structure point of view to apply your spiral like that.
+So I'm gonna use pi colour. Why? Because the value of Pn equal B alpine by value in the N equal to the value of M ultimate divided by P. Since you decide I'm gonna use pi, your ph will be 0.65, your fa will be 0.65.
+The P out of it is given by 600, the M ultimate is given by eight. So what are these things? Then your essentiality Equal Mn divided by P 600 divided by 165.
+923.	
+We have added problem here, be careful. Anyone can tell me what is the unit of this centricity? If this is a mistake, you will do it. H's highly a new unit.
+Okay. So what is the unit of Pn? What is the unit of the output? So the unit of Pn is K. Q. What is the unit of M ultimate? K put so M ultimate divided by A, M will be K put.
+When you divide Mn, which is K divided by Pn, which is K. So the final value will be in which unit H. Kot divided by K. This give of Kenzel this gap, we still have four.
+So the value of point one three three will be found. We will need it in H. So point 33 times 12 will be 1.6 inch. I am going to use this value, not this value.
+Be careful.
+I am going to convert it to H by multiplying it by 2. Step number 4. What is the value of Kn and what is the value of R n. Oh, oh no, no, no, wait.
+Step number 4 is what is the value of gamma? Sorry. What is the value of gamma? Okay? We need to do some geometry arrangement. So if you put your steel reinforcement, I am going to leave the concrete cover from this side and the concrete cover from this side.
+Keep in your mind your dimension here, total is 20. I assume the twenty. If you left the concrete cover, okay, how much you are going to assume for concrete cover?
+One inch is okay, one and a half inch. Two inch is okay. It's up to you. I'm not asking you to for a specific number. So I'm gonna assume it to inch.
+It's okay. Two inches from here and two inches from here. So anybody can tell me what will be the distance between this column of stereo forcing and this column.
+Thank you. This t equal gamma h. This is your H of the cross section. So your H originally it was twin inch. And after you subtract it the concrete cover and the concrete cover that I mentioned from this column to this column of steel rewards is 6.
+So it equal gamma h. So the value of gamma will equal 60 divided by 2, which is 8 divided by 10, which is 0.8. This is the value of gamma point 8.
+Yes, you have a question. I am going to figure out the value of R n and the value of P. Anybody can mind if you want what's the value of R n, I think.
+Over. Um F postroph C. F prime C complete times area. Area cross. Yeah. And what is the what was the value of uh Pn? P N I think. Those are reverse the first question.
+Okay. F to prime C area gross, time H. So this one is all n and this one is key. Correct?
+You don't need to remember any steps. This is the reason why the PE exam is OB mood, or I'm sorry, Open Bob. So everything is open for you, you just need to follow the best.
+Okay, let's put our numbers. The value of Pn, step number one, 923. I'm gonna multiply it by 1000 to be a bad. F a brand C is given by 4000, T S I.
+Any across your column right now is 20 by 20. I selected my dimensions to be 20 by 20. R n will equal the value of Pn, step number 1900 to the free.
+I'm gonna multiply it by 1000 to be in bound. Yes, time escentricity E in H 1.6 divided by F of R000 area gross to i in H one more to in. So what will be the value here and what will be the value?
+So line to thousand by thousand I have to six almost yes. This one is point to O by I found the two values R n and the T N. So your column. I assume Nini N by many inch.
+Friend C is given by 4000. Gamma is given or I can found in point eight. Field is given by 6000. I am going to put my stereo enforcement uniformly distributed.
+The value of Knight 6, the value of R n equal point O5. I need to open my interaction diagram. So guys, if you remember we have a file here called table.
+Do you remember it? In this table, if you remember, we use the sum of them. We used this one for the number of steering bars and what is the cross section area.
+We used this one to figure out the value from minimum and the value of row maxim. And we used these tables when you enter with this value for the beam.
+I can find out the row. And we used these tables one more time for spiral design. If you remember the size and the pitch for spirals. Today we are going to use this or this file.
+If you go down more and more and the more for interaction diagram. We have this one. We have this one. We have this one. We have this one. We have this one.
+We have many. So which interaction diagram I'm gonna use? Okay. First of all, you said you're still reinforcement will be uniformly distributed.
+This one is not uniformly distributed. This one is only on two sides. This one is not uniformly distributed. This one is not uniformly distributed.
+This one is not uniformly distributed. So I'm not going to use any of these interaction diagrams. This one is uniformly distributed. This one is uniform.
+This one is one is a third one. I hope.
+Yeah. Field sixty thousand. Yeah. What is the value of gamma? What's the value of gamma here? No. My value is 0.8. I am not using this one. What's the value of gamma here?
+What's ever? No, I'm not using this one. What is the value of gamma here? 0.8. Here you go. So if you look to this interaction diagram, we have everything we need.
+Your distribution of stereo enforcement is uniform. The value of F of right c for concrete 4000. If E the 6000, the value of gamma 0.8. Here you go.
+This is our interaction diagram. We are going to use. What is the value of your Knight the value of Tn.6. L is 0.6. The value of Rn.05. Then I am going to go up and move horizontally the two lines intersect at this point.
+Which row I'm going to use? I'm going to use the minimum row for this column, which is 1%. Because I cannot go below this one. Looks like we assume more concrete.
+I was more generous. So the interaction of the value of Rn, which is point to O5, and the interaction of the value of Kn, which is 0.6, the two values intersected here.
+Which is below the minimum curve we can use. So I'm going to use the value of the minimum curve, which is row equal 0.21. This row equal area steel divided by area gross of the column.
+Your row is 0.01. Your area still is at known. Your area gross is to any inch by 20 inch. So what may be the value of areas here for inches here?
+I can convert this area to thirteen number five. Number six. All twenty number four. It's up to you. But here in your mind, when you put your serial enforcement, they must be even number.
+So this thirteen must be fourteen. Or I'm gonna use ten number six. I'm gonna use this number six. So I can put here one two three, four, one, two, three, four, one, two, very both.
+We have uh ten. We have ten. Yeah. Ten number six. And the column is 20 by 20. This column can permit and I will do one more example on with this day, how to use your interaction diagram, and uh we will finish the design of columns on the witness day.
+Then next to me, we are going to start with foundation.
+So I am not going to cover anything about foundation, but I'm gonna give you some most important information about foundation. Thank you, and see you on the second.
+You have a question?
+I would like to remind you what we covered so far. We covered if we have column under the effect of X and Lute only. Nothing else. You have to ask yourself the two questions.
+The first equation, this column is toilet column or spiral column. If your column is tight column, so Fe Pn will equal 0.8 Fein 85 F area gross minus area steel plus F yield type area st and this value of A can be 0.65.
+If your column is type under the effect of X and Luke, if your column is a spiral, Fe Pn equal 0.85, I think, Fein 85 F prime C area gross minus area steel plus F yield time area C and in this case your Fe is 0.75.
+If your column is a spider, in the two cases, we are going to start to assume our area stweets 1% to 8% of area gross.
+Don't go below 1% and don't to go above 8%. I have a question. This is very important question. For any reason, somebody asking you a good question like this.
+Hey, we are going to construct reinforced complete beers with depth 20 feet and the diameter is 18 inch.
+Or not? Anybody can answer this question? One of you will say what is going to be A. He didn't learn anything about beers. It's de foundation. We didn't learn something related to D foundation.
+Another body will say, okay, I have no idea.
+What do you mean? Anyone can answer this question? You should. Do you have any idea how to answer this question? Yes. The area steel provided is 4 number 5.
+Four rebars, what is the area of number 5? 0.31.31. So what is the total area? 1.24 inches square. Do you know what is the area gross? What is the total cross section area of this pier by the y 4 time diameter square?
+18 square. So what will be the area of the pier by the y 4 time 18 square. So this area is 254.5 inch square. If you divide your area steel by area gross 1.24 divided by 254.5 and convert it to percentage.
+What do you think? 48, 7 percentage. Yes or no. Your percentage of the steel rebars in this beer is almost 0.5%. No. We have to keep percentage of the area steel related to the area gross to be in this range for any vertical element supporting the axial force.
+Because your beer will support the axial force. That makes sense. So it's a very simple information, but we can use it in a very very important answer.
+Decision like this one. So probably if you would like to maintain the number to be 4, you have to include the size to be number 6, number 7, number 8, or if you would like to keep this size, you have to change this number.
+That makes sense? So have it very simple, very easy, but you have to understand this percentage is very important. We have to keep minimum, we have to keep maximum area st anyway.
+This is the first stage, we learned it last week. And also for a spiral column, you have to design your spiral. What is the size? Typically number 3 or number 4.
+And what is the pitch? You can open your table and find out the size and the pitch. The second scenario we start in this week. If you have a column under the effect of P ultimate and MR.
+Axial force and the bending moment, we will be in a different scenario. We are going to use not equation but mainly diagram. Graphical solution, which is called interaction diagram.
+And the last meeting, I explained what is the concept of this interaction diagram, it's a relationship between the XL4, the column can support and the M ultimate the column can support at the same time.
+So when the M ultimate equals zero, the column can support the highest P ultimate. If you increase the M ultimate, the V ultimate will decrease.
+Anyway, we will not go through these details again, but let's solve this example according to ECI, and we are going we have P ultimate and M al.
+So I am going to use interaction diagram to design short round spiral column. Short round spiral column. Your column looks like it's a circular column.
+Friend C for concrete is given 4000. If ye is given 60,000, the applied load P ultimate equal 500 kept, M ultimate equal 225. So I covered few steps last meeting if you remember.
+I have to start with step number zero. Do you remember what was the step number zero? You remember? No? AG? Yeah. What is the required area gross of this column?
+Because I don't have a column. So area gross equal, do you remember how much? P here. P ultimate divided by 0.6 F prime C. So the P ultimate is given by 500 key.
+I'm gonna multiply it by 1000 to be inbound. And divide it by 0.6 F'C 4000. So what will be the area gross required for this cover? I got 208.33 inches quick.
+Based on the requirement, I am going to convert this area gross to a circle. Because it's a round spiral cover. The diameter of this column will give you area gross by divide 4 by diameter square.
+This area growth must equal or greater than 208.33 inches square. From this relationship, I can estimate what is the minimum diameter we can choose.
+So the minimum diameter we can choose is 16.3 inch.
+So what do you think? 80. 8, okay. I'm gonna use 18. I'm gonna select my diameter to be 18 inch. Let's start our first step. What is the value of Pn?
+P ultimate divided by Fe. Second step. What is the value of Mn, M ultimate divided by Fe? What is the value of the centricity E M divided by Pn?
+If you go back to the steps we cover, you will find these steps. P ultimate is given by 500k. Anybody knows what would be the value of A plus. 85 for a spiral column, your fame is 0.75.
+If you go back to the previous example last meeting, I used the point 65 because the column was tight. If you have a tight column, I'm gonna use Fei 0.65.
+That makes sense. So 500 divided by 0.75 will give you 600 66.67 ultimate which is given by 225 divided by Fe.75, your value will be 300. This one is kept.
+Do I have a mistake? I don't know. ML Mn, which is 300 kip divided by Pn, which is 666.67 kep. Remember, this is intrinsicity will be in foot four five foot.
+I'm gonna multiply it by 12 to be 5.4 inch. Your centricity must be an inch.
+Step number 4, I am going to figure out the value of gamma. After I selected my cross-section of concrete 18 inch diameter, I am going to provide my steel reinforcement inside this circuit.
+I don't quite I don't know how much is the steel reinforcement, but how much you are going to leave for concrete cover? What is the concrete cover you are going to leave?
+Any suggestion? 4. 4 inch. If you have something embedded in soil. So we have contact between concrete and the soil. We need to increase the concrete cover to protect your reinforcement more.
+I'm sorry? Eight. This concrete cover will be assumed for a regular column, something between point or three quarter inch to when and a half. Maybe you can say two H.
+That's fine. But three or four or five, this is a big concrete cover. We can use this concrete cover, but if we have a reason. Strong reason. Mostly if your member embedded in soil or you have environment which is more polluted.
+Anyway, so I'm gonna assume it one and a half from this side, one and a half from the other side, inch inch. Do you know what will be the distance, the inside distance after you lift this concrete cover and this concrete cover?
+50.	15, yes. This fifteen inch equal gamma diameter. This stance between this remote and this remote equal gamma diameter. So gamma diameter equal 15 inch.
+Your diameter is 18 inch. So your gamma will be 15 divided 18. If you divide by 3 will be 5 by 3 will be 6, what will be the value of gamma? 56.83 almost 0.8.
+So your gamma equal point eight. One more time. I can provide sketching here. Here is the diameter 18. Here is the diameter of the steer ups, here is the steering ball, here is the steel reb.
+This distance between here to here will equal gamma diameter. That is your diagram. So I can find out the value of gip number five. Do you remember what was the step number five?
+Yeah, I'm going to figure out the value of Rn and the value of Knight Do you remember what was the value of R in the equation? I'm sorry? The equation.
+Pn C Fri M C area gross. Is it correct? Times. Time what? No, that's Knight. We are doing the same statement. So this is Rn or Kn. Kn. K. So Rn will be Pn is intensity divided by F of line C type area gross type H.
+Or time diameter. Now it's a time diameter. Because your column is a circular column. Pn 66.67. I'm gonna multiply it by 1000 to be in bubble. F of prime c is four thousand area growth is by divide four times eighteen square.
+Pn six hundred sixty six point six seven pi one thousand time is intensity five point four divided by four thousand area gross pi divide four times eighteen square time diameter eighty.
+So what is the value of Kn and what is the value of R N. I think this one will be point six five. And this one will be point two. I am going to open my interaction tag.
+So your your column is not a rectangle. You know, form or non uniform? Yes, it's uh circular. We have this one. We have this one, it's a circular.
+We have this one, it's a circular, and we have this one. So which one I'm gonna use? Let's read what is the title. This one for f prime C4000, 6000, and your gamma is 0.6.
+No, our gamma is not 0.6, our gamma is not 0.7. Our gamma is 0.8, and the f of prime c is 4,000, and the f yield is 67. So I'm gonna use this key.
+What is the value of Rn?
+What is the value of Rn? Here you go, point two. What is the value of Knight six five? This one will be point seven. So 0.65 will be something here.
+Then I'm gonna go horizontal from this value. I'm gonna go vertical from this value. This is the intersection. Anybody can tell me what will be the value from what do you think?48.4.
+What do you think? 0.48.47. Because we should draw parallel graph passing through this file. I think this graph will have a row between 0.04.05, but closer to 0.05, you can assume it point 048.04 7.
+So I'm gonna use 0.048. This row equal area steel divided by area gross. Your row is 0.048, area steel, I have no idea. Area gross by divide 4 by diameter square.
+What will be the value of areas 3? So by the 4 diameter square, time to 48. I got 12 0.2 and inch square. If you decide to use number 5, it will be 4d number 5.
+If you divide to use number 6, it will be 28 number 6. Yeah. Or you can try number 7. Do you know what is uh the area of number 7? I'm sorry? 0.6?
+Yeah, 0.6. Are you sure? 0.6. It will be 21 report. Yes, sir. Do you know what is the area of number 8? Point. Number 8. One over 8.7. Point? 0.79.
+0.79. 16 reverse. 6 report. Do you know what is the mistake we did in the beginning? Because we have a too much area steel. We our minimum requirement is still going to see you just assume 8.
+Yeah. If you are more generous about your concrete, your area still will not be too much like this. That makes sense? Yes, sir. So it's uh I mentioned this before at the beginning, the more concrete, the less is steel.
+The less is concrete, the more steel you expect. So in this diameter, which is around it's a one and a half foot diameter, you have different options.
+I think 40 reverse is too much. Even 28 also to anyone, this reverse are too much. Probably, yeah, we can accept it's a steel reverse. But your area, by the way, your area of steel, it's 4.8%.
+Yes, we're still in the range between 1 and 8. Yes, but it's too much because you assume just a little bit of concrete. This 18 should be 24, should be 30.
+That's fine because you have a lot of load applied to this column 500 if it's too much. Do you have any question regarding this example? Can you show the graph again?
+Okay. In your exam in your chemist project, okay, you have only one trial, but you have to keep in your mind, you can expect some questions. Hey, during the presentation, hey, do you think this number is too much?
+You will say, yeah, we expect this is too much. Do you know why? Yeah, because we assume the diameter of concrete is less. Maybe if we increase this diameter, the stereo enforcement will be existed.
+Does that make sense? If you find something, somebody to ask you this question. Okay. So we finished this part of columns. I have another part. I would like to cover this one.
+Yes, I talked about it before, but let me repeat it one more time. Probably in your exam, I'm gonna ask you to figure out if your column is short.
+What we designed this week and the previous week, it was short. Or your column is long. But if your column is long, we will not cover it's something not very common to find a long column, and also it's more complicated to consider the effect of one.
+So I'm gonna give you just a hint, what you mean by long column, how to figure out the difference between this one and this one mathematically. So do you remember what was the big difference between short column and the longer column?
+Short does not mean short. Does not mean long. Be careful. Short column means buckling is not a big deal. I don't care. If your column is long, the buckling is a big concern.
+We have to consider it. How can I figure out? For example, if I'm giving you a column with a diameter equal 12 inch, and this column has a height equal 10 feet.
+Do you think this column is short or no? This is a question we need to answer then. If we have a column, the height of this column is 10 inch. I'm sorry, 10 feet, and this column at the top is hinge, and at the bottom is hinge connection with the floor.
+Can you tell me this column is short column or longer column? We have this exhibition. This is according to ACI. If this exploration is satisfied, your column is short.
+If this acceptation is not satisfied, and you find the left hand side is bigger than the right hand side, your column will be long. Most of the time we don't have moment because M1 is the moment at the top, and the M2 is the moment at the bottom.
+This term most of the time will be zero. We don't have moment. Even if you have one moment, the second one will be zero. So most of the time, this term will be cancelled.
+So KL divide R smaller than or equal to 34 or greater than 34. Let's do our calculations for this column. What is the value of key? What is the value of L?
+What is the value of R? Do you remember what was the value of K? We covered this before in the previous slide. If your column is hinge hinge, your K equal one.
+If your column is fixed, fix it, your K equal point five. If your column is fixed and hinge, your K equal 0.7. If your column is fixed 3, your K equal 2.
+So based on the condition, the end condition of your column, hinge, hinge, the value of K equal 1. What is the height of your column? 10 feet. What is the radius of geration R?
+We have three values here for the radius of geriation. I am going to use the last one because this one is related to circular column. Your R equal point 25 time diameter.
+According to ECI. If your column is a circular column. So the value of R equal 0.25 diameter of your column 12 inch. Okay? So what will be the value of K L divide R is 1?
+Your L is 10 foot. I'm gonna multiply it by 12 to be an inch. Everything should be an inch. And your R equal to how much is this value? How much?
+40.	Yeah. So this term is 40. Do you think the 40 is smaller than or equal? 34? No. 40 is greater than 34. Because this term is zero. Pine 12 will be zero.
+I have only 34. So unfortunately, the KL divide R is greater than the right hand side, your column is not. We have to consider the effect of button.
+Okay, if if I don't like to consider the effect of buckning, okay, go ahead and change the geometry of this column. One of the questions we can expect in your if the exam.
+What are the different options we can adjust to move your column from long to short? Anyone can tell me a wrong answer? Do you know what is the wrong answer?
+If you would like to move this column. Now this column is long. What should I do? What should I change to move this column from longer column to shorter column?
+The wrong answer to say I am going to change L. Why it's wrong then? Why it's wrong? Do you know why? The L, the height of the column represent what?
+The height of this column represent what? The height of the floor. If you would like to change the height, the length of your column doesn't make sense because the height of the column represents the height of your floor.
+So this option is not available. Are you going to make it 8, 7, 6, 5? So everybody like this. Doesn't make sense. So we cannot change the L, but we can play in K.
+And instead of making your column hinge, make it fix it, fix it. Change the configuration of connection between this end and this end of the column with the floors.
+Yeah, I can adjust this. Hey, your diameter of this column is it is 12. Make it bigger. If you make it bigger, the value of R will be bigger. If the value of R, which is dominated, became bigger, this value will be smaller.
+And instead of 4D, maybe it will be 30, 20, 25, 28, then your condition will be satisfied. So if I'm asking you what are the different effectors affecting the buckling or the condition of the column to be long or short, you can say the end of conditions of the column, fix it, fix it, hinge it, hinge it, fix it, hinge it, fix it, free.
+Or the cross section dimensions, diameter, uh if it's a rectangle, what is the width, what is the length? But don't say the height. We cannot change the height of the column.
+Because this is a big decision. The height of the column represents the height of your floor. We have to keep minimum kilo for your floor. That makes sense.
+Anyone has any question? For a rectangular column, would you have to do it twice? Showing that it's 30% of yes, if you have a rectangular column, this H and this is B.
+H is the longest dimension. You have to multiply 0.3 by this H to get R. So it's always the longest? Yes.
+No, it's a B. Sorry. The smallest one. Times the dimension in the direction stability is being considered for rectangle. But we have a concern about the shortest dimension.
+Because this is a more critical one. Sorry. Small H. Do you have any question? Next meeting will be in the first week of November. So I am going to open.
+So please, if you have a plan to be absent, don't be absent next week. Because then this one I am going to cover reason. Floor one more time. Because we did not cover this in more details.
+How to get your column reactions? How can I get the value of P ultimate on your column?
