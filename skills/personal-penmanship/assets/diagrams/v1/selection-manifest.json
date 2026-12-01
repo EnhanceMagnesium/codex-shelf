@@ -1,0 +1,972 @@
+{
+  "version": 1,
+  "id_convention": "1-based pages, zero-based move-to subpaths excluding page clipping rectangle",
+  "selections": [
+    {
+      "name": "arrow-right-1",
+      "page": 1,
+      "ids": [
+        0,
+        1
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          166.4139,
+          539.7634
+        ],
+        "tail": [
+          76.40888,
+          539.7634
+        ]
+      },
+      "geometry": {
+        "direction": "right"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "head-right",
+      "page": 1,
+      "ids": [
+        1
+      ],
+      "kind": "arrowhead",
+      "anchors": {
+        "tip": [
+          166.4139,
+          539.7634
+        ],
+        "base": [
+          145.4675,
+          539.7634499999999
+        ]
+      },
+      "geometry": {
+        "direction": "right"
+      },
+      "sizes": [
+        5,
+        12
+      ]
+    },
+    {
+      "name": "arrow-right-2",
+      "page": 1,
+      "ids": [
+        2,
+        3
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          166.4139,
+          493.7057
+        ],
+        "tail": [
+          70.25077,
+          493.7057
+        ]
+      },
+      "geometry": {
+        "direction": "right"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "arrow-left-1",
+      "page": 1,
+      "ids": [
+        4,
+        5
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          240.692,
+          539.7634
+        ],
+        "tail": [
+          333.2972,
+          539.7634
+        ]
+      },
+      "geometry": {
+        "direction": "left"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "head-left",
+      "page": 1,
+      "ids": [
+        5
+      ],
+      "kind": "arrowhead",
+      "anchors": {
+        "tip": [
+          240.692,
+          539.7634
+        ],
+        "base": [
+          261.6385,
+          539.7634499999999
+        ]
+      },
+      "geometry": {
+        "direction": "left"
+      },
+      "sizes": [
+        5,
+        12
+      ]
+    },
+    {
+      "name": "arrow-left-2",
+      "page": 1,
+      "ids": [
+        6,
+        7
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          240.692,
+          493.7057
+        ],
+        "tail": [
+          333.2972,
+          493.7057
+        ]
+      },
+      "geometry": {
+        "direction": "left"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "arrow-up-1",
+      "page": 1,
+      "ids": [
+        32,
+        33
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          464.3216,
+          552.7525
+        ],
+        "tail": [
+          464.3234,
+          486.542
+        ]
+      },
+      "geometry": {
+        "direction": "up"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "head-up",
+      "page": 1,
+      "ids": [
+        33
+      ],
+      "kind": "arrowhead",
+      "anchors": {
+        "tip": [
+          464.3216,
+          552.7525
+        ],
+        "base": [
+          464.3216,
+          531.8061
+        ]
+      },
+      "geometry": {
+        "direction": "up"
+      },
+      "sizes": [
+        5,
+        12
+      ]
+    },
+    {
+      "name": "arrow-up-2",
+      "page": 1,
+      "ids": [
+        34,
+        35
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          502.0068,
+          553.1133
+        ],
+        "tail": [
+          502.005,
+          482.525
+        ]
+      },
+      "geometry": {
+        "direction": "up"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "arrow-down-1",
+      "page": 1,
+      "ids": [
+        48,
+        49
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          584.7066,
+          476.7309
+        ],
+        "tail": [
+          584.705,
+          548.625
+        ]
+      },
+      "geometry": {
+        "direction": "down"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "head-down",
+      "page": 1,
+      "ids": [
+        49
+      ],
+      "kind": "arrowhead",
+      "anchors": {
+        "tip": [
+          584.7066,
+          476.7309
+        ],
+        "base": [
+          584.7066,
+          497.6773
+        ]
+      },
+      "geometry": {
+        "direction": "down"
+      },
+      "sizes": [
+        5,
+        12
+      ]
+    },
+    {
+      "name": "arrow-down-2",
+      "page": 1,
+      "ids": [
+        50,
+        51
+      ],
+      "kind": "arrow",
+      "anchors": {
+        "tip": [
+          622.3798,
+          468.2896
+        ],
+        "tail": [
+          622.386,
+          540.425
+        ]
+      },
+      "geometry": {
+        "direction": "down"
+      },
+      "sizes": [
+        24,
+        90
+      ],
+      "quality": "Clean tool-like shaft and filled triangular head, origin of drawing tool not inferred"
+    },
+    {
+      "name": "moment-cw",
+      "page": 1,
+      "ids": [
+        52,
+        53
+      ],
+      "kind": "moment-arrow",
+      "anchors": {
+        "tip": [
+          79.51208,
+          275.3256
+        ],
+        "tail": [
+          176.37555,
+          317.27175
+        ],
+        "center": [
+          137,
+          274
+        ]
+      },
+      "geometry": {
+        "rotation": "cw",
+        "direction_points": [
+          [
+            176.37555,
+            317.27175
+          ],
+          [
+            134,
+            220
+          ],
+          [
+            79.51208,
+            275.3256
+          ]
+        ]
+      },
+      "sizes": [
+        40,
+        90
+      ]
+    },
+    {
+      "name": "moment-ccw",
+      "page": 1,
+      "ids": [
+        82,
+        83
+      ],
+      "kind": "moment-arrow",
+      "anchors": {
+        "tip": [
+          494.0858,
+          245.324
+        ],
+        "tail": [
+          489.2159,
+          322.2929
+        ],
+        "center": [
+          480,
+          279
+        ]
+      },
+      "geometry": {
+        "rotation": "ccw",
+        "direction_points": [
+          [
+            489.2159,
+            322.2929
+          ],
+          [
+            433.9,
+            266.1
+          ],
+          [
+            494.0858,
+            245.324
+          ]
+        ]
+      },
+      "sizes": [
+        40,
+        90
+      ]
+    },
+    {
+      "name": "moment-cw-thin",
+      "page": 1,
+      "ids": [
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "kind": "moment-arrow",
+      "anchors": {},
+      "active": false,
+      "quality": "Thin freehand variant retained for provenance, excluded at small print size",
+      "sizes": [
+        65,
+        100
+      ]
+    },
+    {
+      "name": "moment-ccw-thin",
+      "page": 1,
+      "ids": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "kind": "moment-arrow",
+      "anchors": {},
+      "active": false,
+      "quality": "Thin freehand variant retained for provenance, excluded at small print size",
+      "sizes": [
+        65,
+        100
+      ]
+    },
+    {
+      "name": "pin-1",
+      "page": 2,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "kind": "pin",
+      "anchors": {
+        "contact": [
+          75.9,
+          597.6
+        ],
+        "base": [
+          79.91,
+          534.07
+        ]
+      },
+      "duplicate": "Translated repeated specimen, not independent pen variant",
+      "sizes": [
+        42,
+        70
+      ]
+    },
+    {
+      "name": "pin-2",
+      "page": 2,
+      "ids": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "kind": "pin",
+      "anchors": {
+        "contact": [
+          185.37,
+          597.6
+        ],
+        "base": [
+          189.38,
+          534.07
+        ]
+      },
+      "duplicate": "Translated repeated specimen, not independent pen variant",
+      "sizes": [
+        42,
+        70
+      ]
+    },
+    {
+      "name": "pin-3",
+      "page": 2,
+      "ids": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "kind": "pin",
+      "anchors": {
+        "contact": [
+          301.19,
+          597.6
+        ],
+        "base": [
+          305.2,
+          534.07
+        ]
+      },
+      "duplicate": "Translated repeated specimen, not independent pen variant",
+      "sizes": [
+        42,
+        70
+      ]
+    },
+    {
+      "name": "roller-1",
+      "page": 2,
+      "ids": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "kind": "roller",
+      "anchors": {
+        "contact": [
+          461.3,
+          597.6
+        ],
+        "base": [
+          465.15,
+          534.07
+        ]
+      },
+      "geometry": {
+        "rollers": 2
+      },
+      "duplicate": "Translated repeated specimen, not independent pen variant",
+      "sizes": [
+        42,
+        70
+      ]
+    },
+    {
+      "name": "roller-2",
+      "page": 2,
+      "ids": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "kind": "roller",
+      "anchors": {
+        "contact": [
+          587.19,
+          597.6
+        ],
+        "base": [
+          591.04,
+          534.07
+        ]
+      },
+      "geometry": {
+        "rollers": 2
+      },
+      "duplicate": "Translated repeated specimen, not independent pen variant",
+      "sizes": [
+        42,
+        70
+      ]
+    },
+    {
+      "name": "roller-3",
+      "page": 2,
+      "ids": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "kind": "roller",
+      "anchors": {
+        "contact": [
+          700.6800000000001,
+          597.6
+        ],
+        "base": [
+          704.53,
+          534.07
+        ]
+      },
+      "geometry": {
+        "rollers": 2
+      },
+      "duplicate": "Translated repeated specimen, not independent pen variant",
+      "sizes": [
+        42,
+        70
+      ]
+    },
+    {
+      "name": "dimension-tick-1",
+      "page": 3,
+      "ids": [
+        3,
+        4
+      ],
+      "kind": "tick",
+      "anchors": {
+        "intersection": [
+          53,
+          504.2
+        ]
+      },
+      "sizes": [
+        6,
+        16
+      ]
+    },
+    {
+      "name": "dimension-tick-2",
+      "page": 3,
+      "ids": [
+        10,
+        11,
+        12
+      ],
+      "kind": "tick",
+      "anchors": {
+        "intersection": [
+          316,
+          504.2
+        ]
+      },
+      "sizes": [
+        6,
+        16
+      ]
+    },
+    {
+      "name": "extension-1",
+      "page": 3,
+      "ids": [
+        0,
+        1,
+        2
+      ],
+      "kind": "extension",
+      "anchors": {},
+      "sizes": [
+        35,
+        90
+      ]
+    },
+    {
+      "name": "extension-2",
+      "page": 3,
+      "ids": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "kind": "extension",
+      "anchors": {},
+      "sizes": [
+        35,
+        90
+      ]
+    },
+    {
+      "name": "dimension-horizontal-style",
+      "page": 3,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "kind": "style-reference",
+      "anchors": {},
+      "uses": [
+        "composition only, replace span length with calculated line"
+      ],
+      "sizes": [
+        100,
+        190
+      ]
+    },
+    {
+      "name": "dimension-vertical-style",
+      "page": 3,
+      "ids": [
+        30,
+        31,
+        32,
+        43
+      ],
+      "kind": "style-reference",
+      "anchors": {},
+      "uses": [
+        "composition only, no independent axis stretching"
+      ],
+      "sizes": [
+        100,
+        190
+      ]
+    },
+    {
+      "name": "leader-1",
+      "page": 3,
+      "ids": [
+        45,
+        46
+      ],
+      "kind": "leader",
+      "anchors": {
+        "tip": [
+          198.1463,
+          63.21381
+        ]
+      },
+      "sizes": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "leader-2",
+      "page": 3,
+      "ids": [
+        68,
+        69
+      ],
+      "kind": "leader",
+      "anchors": {
+        "tip": [
+          134.1132,
+          72.08906
+        ]
+      },
+      "sizes": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "bar-dot-small-1",
+      "page": 4,
+      "ids": [
+        0
+      ],
+      "kind": "bar-dot",
+      "anchors": {},
+      "sizes": [
+        3,
+        7
+      ],
+      "quality": "Complete scribbled filled contour, written physical size not used"
+    },
+    {
+      "name": "bar-dot-small-2",
+      "page": 4,
+      "ids": [
+        2
+      ],
+      "kind": "bar-dot",
+      "anchors": {},
+      "sizes": [
+        3,
+        7
+      ],
+      "quality": "Complete scribbled filled contour, written physical size not used"
+    },
+    {
+      "name": "bar-dot-small-3",
+      "page": 4,
+      "ids": [
+        4
+      ],
+      "kind": "bar-dot",
+      "anchors": {},
+      "sizes": [
+        3,
+        7
+      ],
+      "quality": "Complete scribbled filled contour, written physical size not used"
+    },
+    {
+      "name": "bar-dot-large-1",
+      "page": 4,
+      "ids": [
+        1
+      ],
+      "kind": "bar-dot",
+      "anchors": {},
+      "sizes": [
+        4,
+        9
+      ],
+      "quality": "Complete scribbled filled contour, written physical size not used"
+    },
+    {
+      "name": "bar-dot-large-2",
+      "page": 4,
+      "ids": [
+        3
+      ],
+      "kind": "bar-dot",
+      "anchors": {},
+      "sizes": [
+        4,
+        9
+      ],
+      "quality": "Complete scribbled filled contour, written physical size not used"
+    },
+    {
+      "name": "bar-dot-large-3",
+      "page": 4,
+      "ids": [
+        5
+      ],
+      "kind": "bar-dot",
+      "anchors": {},
+      "sizes": [
+        4,
+        9
+      ],
+      "quality": "Complete scribbled filled contour, written physical size not used"
+    },
+    {
+      "name": "hoop-1",
+      "page": 4,
+      "ids": [
+        31,
+        32
+      ],
+      "kind": "hoop",
+      "anchors": {},
+      "sizes": [
+        60,
+        150
+      ],
+      "quality": "Inner and outer contours form one compound nonzero fill, source dimensions are coordinate bounds",
+      "duplicate": "Translated repeated specimen, not independent pen variant"
+    },
+    {
+      "name": "hoop-2",
+      "page": 4,
+      "ids": [
+        55,
+        56
+      ],
+      "kind": "hoop",
+      "anchors": {},
+      "sizes": [
+        60,
+        150
+      ],
+      "quality": "Inner and outer contours form one compound nonzero fill, source dimensions are coordinate bounds",
+      "duplicate": "Translated repeated specimen, not independent pen variant"
+    },
+    {
+      "name": "integrated-beam-style",
+      "page": 5,
+      "ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "kind": "style-reference",
+      "anchors": {},
+      "uses": [
+        "composition only, labels excluded, calculate load spacing and supports"
+      ],
+      "sizes": [
+        150,
+        330
+      ]
+    },
+    {
+      "name": "positive-moment-style",
+      "page": 5,
+      "ids": [
+        60
+      ],
+      "kind": "style-reference",
+      "anchors": {},
+      "uses": [
+        "style only, not exact UDL parabola"
+      ],
+      "sizes": [
+        100,
+        250
+      ]
+    }
+  ]
+}

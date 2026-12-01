@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "seed": 414,
+  "registry_sha256": "04d4bfa160133c18b8858d830137a6409fecea714e86f16b12344061dfd48586",
+  "source_sha256": "f0bf0157ee00a2194e78d1e62dc10380e77702c6a004633b618fe4d6f2e5b944",
+  "files": {
+    "assets/diagrams/v1/selection-manifest.json": "244a41823719f069327dc748d1511d35e38a1c9d5e237e904d679aab40a1fffb",
+    "assets/diagrams/v1/library.json": "04d4bfa160133c18b8858d830137a6409fecea714e86f16b12344061dfd48586",
+    "assets/diagrams/v1/sources/structural-diagram-example.pdf": "f0bf0157ee00a2194e78d1e62dc10380e77702c6a004633b618fe4d6f2e5b944",
+    "scripts/diagram_adapter.py": "1dfb4a8c16539e2ddb02328188a24c977be101a20f41a5756d98caff521d78cd",
+    "scripts/build_diagram_resources.py": "85d8cd078d763e721adfc0b75bc33c6734004338ed699c421f2b09703e6bc8d2",
+    "scripts/extract_diagram_resources.py": "3cbc7d1b05c214037fe2354f3aee899e888509e457d963091e348559cfca92d7",
+    "references/structural-diagrams.md": "23ca9705e0f28c923026b6f20884cf04ba7dd9e2ffbc01966565025b633a35cb"
+  },
+  "character_model_unchanged": true,
+  "rebuild_verified": true,
+  "enabled": 38,
+  "excluded": 2
+}
